@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.acougue.pdv.controller.FinanceiroController"
+            stylesheets="@../css/estilo.css">
+
+    <top>
+        <ToolBar>
+            <Label text="Contas a Pagar e Receber" />
+        </ToolBar>
+    </top>
+
+    <center>
+        <TabPane>
+            <Tab text="Contas a Receber">
+                <VBox spacing="10" padding="20">
+                    <TableView fx:id="tabelaReceber">
+                        <columns>
+                            <TableColumn fx:id="colNomeReceber" text="Cliente"/>
+                            <TableColumn fx:id="colValorReceber" text="Valor (R$)"/>
+                            <TableColumn fx:id="colVencimentoReceber" text="Vencimento"/>
+                            <TableColumn fx:id="colStatusReceber" text="Status"/>
+                        </columns>
+                    </TableView>
+                    <Button text="Marcar como Recebido" onAction="#marcarRecebido"/>
+                </VBox>
+            </Tab>
+
+            <Tab text="Contas a Pagar">
+                <VBox spacing="10" padding="20">
+                    <TableView fx:id="tabelaPagar">
+                        <columns>
+                            <TableColumn fx:id="colNomePagar" text="Fornecedor"/>
+                            <TableColumn fx:id="colValorPagar" text="Valor (R$)"/>
+                            <TableColumn fx:id="colVencimentoPagar" text="Vencimento"/>
+                            <TableColumn fx:id="colStatusPagar" text="Status"/>
+                        </columns>
+                    </TableView>
+                    <Button text="Marcar como Pago" onAction="#marcarPago"/>
+                </VBox>
+            </Tab>
+        </TabPane>
+    </center>
+</BorderPane>

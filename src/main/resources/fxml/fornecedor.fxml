@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.acougue.pdv.controller.FornecedorController"
+            stylesheets="@../css/estilo.css">
+
+    <top>
+        <ToolBar>
+            <Label text="Cadastro de Fornecedores" styleClass="title"/>
+        </ToolBar>
+    </top>
+
+    <center>
+        <ScrollPane fitToWidth="true" fitToHeight="true">
+            <VBox spacing="20" style="-fx-background-color: white; -fx-background-radius: 10; -fx-padding: 20; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 10, 0.3, 0, 4)">
+                <GridPane hgap="10" vgap="10">
+                    <columnConstraints>
+                        <ColumnConstraints percentWidth="30"/>
+                        <ColumnConstraints percentWidth="70"/>
+                    </columnConstraints>
+
+                    <Label text="Nome:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                    <TextField fx:id="nomeField" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                    <Label text="CNPJ:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                    <TextField fx:id="cnpjField" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                    <Label text="Telefone:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                    <TextField fx:id="telefoneField" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                    <Label text="Endereço:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                    <TextField fx:id="enderecoField" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+                </GridPane>
+
+                <HBox spacing="10" alignment="CENTER_RIGHT">
+                    <Button text="Salvar" onAction="#salvarFornecedor"/>
+                    <Button text="Limpar" onAction="#limparCampos"/>
+                    <Button text="Excluir Selecionado" onAction="#excluirFornecedor"/>
+                </HBox>
+
+                <TableView fx:id="tabelaFornecedores" VBox.vgrow="ALWAYS">
+                    <columns>
+                        <TableColumn fx:id="colNome" text="Nome"/>
+                        <TableColumn fx:id="colCnpj" text="CNPJ"/>
+                        <TableColumn fx:id="colTelefone" text="Telefone"/>
+                        <TableColumn fx:id="colEndereco" text="Endereço"/>
+                    </columns>
+                </TableView>
+            </VBox>
+        </ScrollPane>
+    </center>
+</BorderPane>

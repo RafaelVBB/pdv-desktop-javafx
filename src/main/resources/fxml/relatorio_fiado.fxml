@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.acougue.pdv.controller.RelatorioFiadoController"
+            stylesheets="@../css/estilo.css">
+
+    <top>
+        <ToolBar>
+            <Label text="Relatório de Fiado Pendente" styleClass="title"/>
+        </ToolBar>
+    </top>
+
+    <center>
+        <VBox spacing="10">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+
+            <TableView fx:id="tabelaFiado">
+                <columns>
+                    <TableColumn fx:id="colNome" text="Cliente"/>
+                    <TableColumn fx:id="colSaldo" text="Saldo Fiado (R$)"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </center>
+</BorderPane>

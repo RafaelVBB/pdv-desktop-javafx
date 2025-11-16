@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.acougue.pdv.controller.MenuController"
+            stylesheets="@../css/estilo.css">
+
+    <left>
+        <VBox spacing="10" style="-fx-background-color: #2c3e50;" prefWidth="220">
+            <padding>
+                <Insets top="20" right="10" bottom="20" left="10"/>
+            </padding>
+
+            <Label text="PDV Açougue" styleClass="title" style="-fx-text-fill: white;"/>
+            <Separator/>
+
+            <Button text="Dashboard" onAction="#abrirDashboard" prefWidth="200"/>
+            <Button text="Nova Venda" onAction="#abrirVenda" prefWidth="200"/>
+            <Button text="Clientes" onAction="#abrirCliente" prefWidth="200"/>
+            <Button text="Produtos" onAction="#abrirCadastroProdutos" prefWidth="200"/>
+            <Button text="Cortes de Carne" onAction="#abrirCortesCarne" prefWidth="200"/>
+            <Button text="Fornecedores" onAction="#abrirFornecedor" prefWidth="200"/>
+            <Button text="Compras" onAction="#abrirCompra" prefWidth="200"/>
+            <Button text="Fiado" onAction="#abrirFiado" prefWidth="200"/>
+            <Button text="Pagamento Fiado" onAction="#abrirPagamento" prefWidth="200"/>
+            <Button text="Estoque" onAction="#abrirEstoque" prefWidth="200"/>
+            <Button text="Desossa" onAction="#abrirTelaDesossa" prefWidth="200"/>
+            <Button text="Balança" onAction="#abrirBalanca" prefWidth="200"/>
+            <Button text="Painel" onAction="#abrirPainel" prefWidth="200"/>
+            <Button text="Histórico" onAction="#abrirHistorico" prefWidth="200"/>
+            <Button text="Custo Operacional" onAction="#abrirCustoOperacional" prefWidth="200"/>
+
+            <TitledPane text="Relatórios" expanded="false">
+                <VBox spacing="5">
+                    <padding>
+                        <Insets top="5" right="5" bottom="5" left="5"/>
+                    </padding>
+                    <Button text="Dashboard Financeiro" onAction="#abrirDashboardFinanceiro" prefWidth="200"/>
+                    <Button text="Compras" onAction="#abrirRelatorioCompras" prefWidth="180"/>
+                    <Button text="Fiado" onAction="#abrirRelatorioFiado" prefWidth="180"/>
+                    <Button text="Vendas" onAction="#abrirRelatorioVendas" prefWidth="180"/>
+                    <Button text="Por Produto" onAction="#abrirRelatorioProdutos" prefWidth="180"/>
+                    <Button text="Financeiro" onAction="#abrirFinanceiro" prefWidth="180"/>
+                </VBox>
+            </TitledPane>
+
+            <Separator/>
+            <Button text="Sair" onAction="#sair" prefWidth="200" styleClass="exit"/>
+        </VBox>
+    </left>
+
+    <center>
+        <Label text="Bem-vindo ao sistema PDV!" styleClass="title" alignment="CENTER"/>
+    </center>
+</BorderPane>

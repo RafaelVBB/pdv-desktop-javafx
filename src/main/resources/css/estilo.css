@@ -1,0 +1,97 @@
+.root {
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-background-color: #ecf0f1;
+}
+
+/* Botões padrão */
+.button {
+    -fx-background-color: #34495e;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+    -fx-padding: 6 12 6 12;
+}
+
+.button:hover {
+    -fx-background-color: #3d566e;
+}
+
+/* Botão de fechar */
+.button.exit {
+    -fx-background-color: #e74c3c;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+}
+
+/* Título de painéis */
+.titled-pane > .title {
+    -fx-background-color: #1abc9c;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 5 10 5 10;
+}
+
+/* Labels */
+.label {
+    -fx-text-fill: #2c3e50;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.label.title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #34495e;
+}
+
+/* Barra superior */
+.tool-bar {
+    -fx-background-color: #1abc9c;
+    -fx-padding: 10;
+}
+
+/* Gráficos */
+.chart {
+    -fx-background-color: transparent;
+}
+
+.chart-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+.chart-legend {
+    -fx-font-size: 13px;
+    -fx-text-fill: #2c3e50;
+}
+
+.chart-bar {
+    -fx-bar-fill: linear-gradient(to top, #3498db, #5dade2);
+}
+
+.chart-pie-label-line {
+    -fx-stroke: #555;
+}
+
+.axis-label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #2c3e50;
+}
+
+.axis-tick-mark {
+    -fx-stroke: #34495e;
+}
+
+.axis {
+    -fx-tick-label-fill: #34495e;
+}
+
+/* Painéis com sombra */
+.stack-pane > .vbox {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 10, 0.3, 0, 4);
+}

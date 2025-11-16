@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.acougue.pdv.controller.DashboardController"
+            stylesheets="@../css/estilo.css">
+
+    <top>
+        <ToolBar>
+            <Label text="Dashboard Financeiro" styleClass="title"/>
+            <Pane HBox.hgrow="ALWAYS"/>
+            <Button text="Fechar" onAction="#fecharDashboard" styleClass="button exit"/>
+        </ToolBar>
+    </top>
+
+    <center>
+        <ScrollPane fitToWidth="true" fitToHeight="true">
+            <VBox spacing="20" style="-fx-background-color: white; -fx-background-radius: 10; -fx-padding: 20; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 10, 0.3, 0, 4)">
+                <Label fx:id="totalFaturamentoLabel" text="Faturamento Total: R$ 0.00" styleClass="label"/>
+
+                <BarChart fx:id="graficoVendas" title="Faturamento por Dia" categoryGap="10" barGap="5" VBox.vgrow="ALWAYS">
+                    <xAxis>
+                        <CategoryAxis label="Data"/>
+                    </xAxis>
+                    <yAxis>
+                        <NumberAxis label="Valor (R$)"/>
+                    </yAxis>
+                </BarChart>
+
+                <PieChart fx:id="graficoRecebimentos" title="Recebido vs Fiado" VBox.vgrow="ALWAYS"/>
+
+                <BarChart fx:id="graficoProdutos" title="Top 10 Produtos Vendidos" categoryGap="10" barGap="5" VBox.vgrow="ALWAYS">
+                    <xAxis>
+                        <CategoryAxis label="Produto"/>
+                    </xAxis>
+                    <yAxis>
+                        <NumberAxis label="Quantidade"/>
+                    </yAxis>
+                </BarChart>
+            </VBox>
+        </ScrollPane>
+    </center>
+</BorderPane>

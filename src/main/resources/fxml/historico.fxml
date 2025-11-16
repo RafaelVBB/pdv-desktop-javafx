@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.acougue.pdv.controller.HistoricoController"
+            stylesheets="@../css/estilo.css">
+
+    <top>
+        <ToolBar>
+            <Label text="Histórico de Vendas" />
+        </ToolBar>
+    </top>
+
+    <center>
+        <VBox spacing="10">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+
+            <TableView fx:id="tabelaHistorico" prefHeight="400">
+                <columns>
+                    <TableColumn fx:id="colData" text="Data" prefWidth="150"/>
+                    <TableColumn fx:id="colTotal" text="Total (R$)" prefWidth="100"/>
+                    <TableColumn fx:id="colResumo" text="Resumo dos Itens" prefWidth="400"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </center>
+</BorderPane>

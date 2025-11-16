@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.acougue.pdv.controller.CustoController"
+            stylesheets="@../css/estilo.css">
+
+    <top>
+        <ToolBar>
+            <Label text="Custo Operacional" />
+        </ToolBar>
+    </top>
+
+    <center>
+        <VBox spacing="10">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+
+            <HBox spacing="10">
+                <Label text="Descrição:"/>
+                <TextField fx:id="descricaoField" prefWidth="200"/>
+            </HBox>
+
+            <HBox spacing="10">
+                <Label text="Valor (R$):"/>
+                <TextField fx:id="valorField" prefWidth="100"/>
+            </HBox>
+
+            <Button text="Registrar Custo" onAction="#registrarCusto"/>
+            <TableView fx:id="tabelaCustos" prefHeight="300">
+                <columns>
+                    <TableColumn fx:id="colDescricao" text="Descrição" prefWidth="300"/>
+                    <TableColumn fx:id="colValor" text="Valor (R$)" prefWidth="100"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </center>
+</BorderPane>

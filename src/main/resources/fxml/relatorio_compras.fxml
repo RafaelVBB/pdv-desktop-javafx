@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.acougue.pdv.controller.RelatorioComprasController"
+            stylesheets="@../css/estilo.css">
+
+    <top>
+        <ToolBar>
+            <Label text="Relatório de Compras por Fornecedor" styleClass="title"/>
+        </ToolBar>
+    </top>
+
+    <center>
+        <VBox spacing="10">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+
+            <HBox spacing="10">
+                <DatePicker fx:id="dataInicio" promptText="Data Início"/>
+                <DatePicker fx:id="dataFim" promptText="Data Fim"/>
+                <ComboBox fx:id="comboFornecedor" prefWidth="200" promptText="Fornecedor"/>
+                <Button text="Filtrar" onAction="#filtrar"/>
+            </HBox>
+
+            <TableView fx:id="tabelaCompras">
+                <columns>
+                    <TableColumn fx:id="colProduto" text="Produto"/>
+                    <TableColumn fx:id="colQuantidade" text="Quantidade"/>
+                    <TableColumn fx:id="colPreco" text="Preço Unitário"/>
+                    <TableColumn fx:id="colTotal" text="Total"/>
+                    <TableColumn fx:id="colData" text="Data"/>
+                </columns>
+            </TableView>
+
+            <Label fx:id="totalLabel" text="Total Geral: R$ 0.00" styleClass="label"/>
+        </VBox>
+    </center>
+</BorderPane>

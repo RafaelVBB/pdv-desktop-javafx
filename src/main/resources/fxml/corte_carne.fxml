@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.acougue.pdv.controller.CorteCarneController"
+            stylesheets="@../css/estilo.css">
+
+    <top>
+        <ToolBar>
+            <Label text="Cadastro de Cortes de Carne" />
+        </ToolBar>
+    </top>
+
+    <center>
+        <VBox spacing="10">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+
+            <HBox spacing="10">
+                <Label text="Nome do Corte:"/>
+                <TextField fx:id="nomeField" prefWidth="200"/>
+            </HBox>
+
+            <HBox spacing="10">
+                <Label text="Preço por kg:"/>
+                <TextField fx:id="precoField" prefWidth="100"/>
+            </HBox>
+
+            <Button text="Salvar Corte" onAction="#salvarCorte"/>
+            <TableView fx:id="tabelaCortes" prefHeight="300">
+                <columns>
+                    <TableColumn fx:id="colNome" text="Corte"/>
+                    <TableColumn fx:id="colPreco" text="Preço/kg"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </center>
+</BorderPane>

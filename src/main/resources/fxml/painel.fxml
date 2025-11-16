@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.acougue.pdv.controller.PainelController"
+            stylesheets="@../css/estilo.css">
+
+    <top>
+        <ToolBar>
+            <Label text="Painel de Gestão" />
+        </ToolBar>
+    </top>
+
+    <center>
+        <VBox spacing="20">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+
+            <Label text="Faturamento Diário"/>
+            <LineChart fx:id="graficoFaturamento" title="Faturamento por Dia">
+                <xAxis>
+                    <CategoryAxis label="Data"/>
+                </xAxis>
+                <yAxis>
+                    <NumberAxis label="Total (R$)"/>
+                </yAxis>
+            </LineChart>
+
+            <Label text="Produtos Mais Vendidos"/>
+            <BarChart fx:id="graficoProdutos" title="Mais Vendidos">
+                <xAxis>
+                    <CategoryAxis label="Produto"/>
+                </xAxis>
+                <yAxis>
+                    <NumberAxis label="Quantidade"/>
+                </yAxis>
+            </BarChart>
+
+            <Label text="Fiado por Cliente"/>
+            <PieChart fx:id="graficoFiado" title="Fiado Acumulado"/>
+        </VBox>
+    </center>
+</BorderPane>

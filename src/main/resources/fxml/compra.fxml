@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.acougue.pdv.controller.CompraController">
+
+    <top>
+        <ToolBar>
+            <Label text="Registro de Compras" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+        </ToolBar>
+    </top>
+
+    <center>
+        <VBox spacing="15" padding="20">
+            <GridPane hgap="10" vgap="10">
+                <Label text="Fornecedor:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <ComboBox fx:id="fornecedorCombo" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                <Label text="Código de Barras:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <TextField fx:id="codigoProdutoField" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                <Label text="Quantidade:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                <TextField fx:id="quantidadeField" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                <Label text="Valor Unitário:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                <TextField fx:id="valorUnitarioField" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+                <Label text="Data:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+                <DatePicker fx:id="dataPicker" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+            </GridPane>
+
+            <HBox spacing="10" alignment="CENTER_RIGHT">
+                <Button text="Salvar Compra" onAction="#salvarCompra"/>
+            </HBox>
+        </VBox>
+    </center>
+</BorderPane>

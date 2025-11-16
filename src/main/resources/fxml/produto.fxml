@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.acougue.pdv.controller.ProdutoController">
+
+    <top>
+        <ToolBar>
+            <Label text="Cadastro de Produtos" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+        </ToolBar>
+    </top>
+
+    <center>
+        <VBox spacing="10" alignment="CENTER" padding="10">
+            <TextField fx:id="nomeField" promptText="Nome do Produto"/>
+            <TextField fx:id="codigoBarrasField" promptText="Código de Barras"/>
+            <TextField fx:id="precoField" promptText="Preço"/>
+            <TextField fx:id="estoqueField" promptText="Estoque"/>
+            <TextField fx:id="minimoField" promptText="Estoque Mínimo"/>
+
+            <HBox spacing="10">
+                <Button text="Salvar" onAction="#salvarProduto"/>
+                <Button text="Excluir" onAction="#excluirProduto"/>
+                <Button text="Limpar" onAction="#limparCampos"/>
+            </HBox>
+
+            <TableView fx:id="tabelaProdutos" prefHeight="300">
+                <columns>
+                    <TableColumn fx:id="colNome" text="Nome"/>
+                    <TableColumn fx:id="colCodigoBarras" text="Código"/>
+                    <TableColumn fx:id="colPreco" text="Preço"/>
+                    <TableColumn fx:id="colEstoque" text="Estoque"/>
+                    <TableColumn fx:id="colMinimo" text="Mínimo"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </center>
+</BorderPane>

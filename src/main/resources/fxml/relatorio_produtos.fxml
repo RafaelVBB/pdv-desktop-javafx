@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.acougue.pdv.controller.RelatorioProdutosController"
+            stylesheets="@../css/estilo.css">
+
+    <top>
+        <ToolBar>
+            <Label text="Relatório por Produto" styleClass="title"/>
+        </ToolBar>
+    </top>
+
+    <center>
+        <VBox spacing="10">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+
+            <HBox spacing="10">
+                <DatePicker fx:id="dataInicio" promptText="Data Início"/>
+                <DatePicker fx:id="dataFim" promptText="Data Fim"/>
+                <Button text="Gerar Relatório" onAction="#gerarRelatorio"/>
+            </HBox>
+
+            <TableView fx:id="tabelaProdutos">
+                <columns>
+                    <TableColumn fx:id="colProduto" text="Produto"/>
+                    <TableColumn fx:id="colQuantidade" text="Quantidade Vendida"/>
+                    <TableColumn fx:id="colFaturamento" text="Faturamento (R$)"/>
+                </columns>
+            </TableView>
+
+            <Label fx:id="totalGeralLabel" text="Faturamento Total: R$ 0.00" styleClass="label"/>
+        </VBox>
+    </center>
+</BorderPane>

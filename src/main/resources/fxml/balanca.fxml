@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.acougue.pdv.controller.BalancaController"
+            stylesheets="@../css/estilo.css">
+
+    <top>
+        <ToolBar>
+            <Label text="Integração com Balança" />
+        </ToolBar>
+    </top>
+
+    <center>
+        <VBox spacing="10" alignment="CENTER">
+            <padding>
+                <Insets top="30" right="20" bottom="30" left="20"/>
+            </padding>
+
+            <Label text="Peso lido da balança:"/>
+            <TextField fx:id="pesoField" promptText="Digite ou simule o peso (kg)" prefWidth="200"/>
+            <Button text="Confirmar Peso" onAction="#confirmarPeso"/>
+            <Label fx:id="resultadoLabel" text=""/>
+        </VBox>
+    </center>
+</BorderPane>

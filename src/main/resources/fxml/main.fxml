@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.acougue.pdv.controller.MainController">
+
+    <top>
+        <ToolBar>
+            <Label text="Menu Principal" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+        </ToolBar>
+    </top>
+
+    <center>
+        <VBox spacing="10" alignment="CENTER">
+            <Button text="Produtos" onAction="#abrirProdutos"/>
+            <Button text="Estoque" onAction="#abrirEstoque"/>
+            <Button text="Vendas" onAction="#abrirVendas"/>
+            <Button text="Relatórios" onAction="#abrirRelatorios"/>
+            <Button text="Clientes" onAction="#abrirClientes"/>
+            <Button text="Fiado" onAction="#abrirFiado"/>
+        </VBox>
+    </center>
+</BorderPane>

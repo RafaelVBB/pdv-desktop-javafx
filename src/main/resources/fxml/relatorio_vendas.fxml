@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.acougue.pdv.controller.RelatorioVendasController"
+            stylesheets="@../css/estilo.css">
+
+    <top>
+        <ToolBar>
+            <Label text="Relatório de Vendas por Período" styleClass="title"/>
+        </ToolBar>
+    </top>
+
+    <center>
+        <VBox spacing="10">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+
+            <HBox spacing="10">
+                <DatePicker fx:id="dataInicio" promptText="Data Início"/>
+                <DatePicker fx:id="dataFim" promptText="Data Fim"/>
+                <Button text="Gerar Relatório" onAction="#gerarRelatorio"/>
+            </HBox>
+
+            <TableView fx:id="tabelaVendas">
+                <columns>
+                    <TableColumn fx:id="colData" text="Data"/>
+                    <TableColumn fx:id="colCliente" text="Cliente"/>
+                    <TableColumn fx:id="colTotal" text="Total (R$)"/>
+                </columns>
+            </TableView>
+
+            <Label fx:id="totalGeralLabel" text="Total Geral: R$ 0.00" styleClass="label"/>
+
+            <HBox spacing="10">
+                <Button text="Exportar para PDF" onAction="#exportarParaPDF"/>
+                <Button text="Exportar para Excel" onAction="#exportarParaExcel"/>
+            </HBox>
+        </VBox>
+    </center>
+</BorderPane>
